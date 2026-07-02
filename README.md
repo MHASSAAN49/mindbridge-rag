@@ -4,9 +4,7 @@ Safety-Aware RAG Assistant for Final-Year Project Stress.
 
 ## Team
 
-- Hassaan (049) - Team Lead
-- Zarish (028)
-- Areesha (020)
+- Hassaan (049)
 
 ## Project Overview
 
